@@ -8,7 +8,7 @@ const CATS=[
  {id:'free',name:'Free downloads',blurb:'Start free: resume template and interview guides.',icon:'🎁'}
 ];
 const PRODUCTS=[
- {id:'ai-side-hustle',cat:'ai-skills',name:'AI Side Hustle Masterclass',tag:'New · Launch price',price:199,regularPrice:599,desc:'English self-study kit: 8 modules, 100 AI prompts, client outreach templates and a 30-day action plan.',url:'ai-side-hustle.html',buy:'https://rzp.io/rzp/TeHD8RX',img:'ai-side-hustle-cover.png',width:1254,height:1254},
+ {id:'ai-side-hustle',cat:'ai-skills',name:'AI Side Hustle Masterclass',tag:'New · Launch price',price:199,regularPrice:599,desc:'English self-study kit: 8 modules, 100 AI prompts, client outreach templates and a 30-day action plan.',url:'ai-side-hustle.html',buy:'https://rzp.io/rzp/TeHD8RX',img:'ai-side-hustle-cover.jpg',width:900,height:900},
  {id:'career-pack',cat:'careers',name:'RDW Career Pack',tag:'Most popular',price:299,desc:'3 ATS resume templates, 3 cover letters, LinkedIn guide, 200 interview answers and 10 AI prompts.',url:'career-pack.html',buy:'https://rzp.io/rzp/rdw-career-pack',img:'career-pack-cover-v2.png'},
  {id:'get-shortlisted',cat:'ebooks',name:'Get Shortlisted',tag:'Launch price',price:99,desc:'The 30-day interview-call plan for Indian freshers.',url:'ebook-get-shortlisted.html',buy:'https://rzp.io/rzp/rdw-get-shortlisted',img:'ebook-get-shortlisted-v2.png'},
  {id:'ai-proof',cat:'ebooks',name:'AI-Proof Your Career',tag:'Launch price',price:129,desc:'A 21-day ChatGPT skills plan for jobs in India.',url:'ebook-ai-proof-career.html',buy:'https://rzp.io/rzp/rdw-ai-proof-career',img:'ebook-ai-proof-career-v2.png'},
