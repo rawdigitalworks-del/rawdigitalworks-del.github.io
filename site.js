@@ -3,7 +3,7 @@ window.RDW_BREVO_FORM_URL="https://3f563a23.sibforms.com/serve/MUIFAN9rN9_JKhdSI
 /* Google Form link for reviews. Empty = review.html sends the review on WhatsApp. */
 window.RDW_REVIEW_FORM_URL="https://docs.google.com/forms/d/e/1FAIpQLSca4xlqouJVqSxdMhO4znGBKT5ku2yRyrDBTWsJVJga-dzSCg/viewform";
 /* Shared header/footer and mobile menu. */
-const PAGES=[['index.html','Home'],['index.html#shop','Store'],['career-pack.html','Career Pack'],['ebooks.html','E-books'],['free-resume-template.html','Free Template'],['guides.html','Guides'],['about.html','About'],['contact.html','Contact']];
+const PAGES=[['index.html','Home'],['index.html#shop','Store'],['career-pack.html','Career Pack'],['one-crore-challenge.html','₹1 Cr Challenge'],['ebooks.html','E-books'],['free-resume-template.html','Free Template'],['guides.html','Guides'],['about.html','About'],['contact.html','Contact']];
 const here=location.pathname.split('/').pop()||'index.html';
 document.getElementById('top').innerHTML=`<div class="wrap nav"><a class="brand" href="index.html"><img src="logo-rdw-nav.png" alt="Raw Digital Works logo" width="95" height="38">RAW DIGITAL WORKS</a>
 <button class="menu" aria-label="Menu" onclick="document.querySelector('.links').classList.toggle('open')">☰</button>

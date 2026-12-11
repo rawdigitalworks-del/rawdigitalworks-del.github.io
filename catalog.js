@@ -1,5 +1,6 @@
 /* Single source of truth for the store. Edit here; Home and Store pages both read it. */
 const CATS=[
+ {id:'experiments',name:'Live experiments',blurb:'Follow transparent digital-product experiments from Raw Digital Works.',icon:'✦'},
  {id:'ai-skills',name:'AI skills',blurb:'Practical self-study kits for AI content creation and freelancing.',icon:'✦'},
  {id:'careers',name:'Careers',blurb:'Resume templates, cover letters and interview answers.',icon:'📄'},
  {id:'ebooks',name:'E-books',blurb:'Short practical PDFs for job seekers and side income.',icon:'📘'},
@@ -8,6 +9,7 @@ const CATS=[
  {id:'free',name:'Free downloads',blurb:'Start free: resume template and interview guides.',icon:'🎁'}
 ];
 const PRODUCTS=[
+ {id:'one-crore-challenge',cat:'experiments',name:'The ₹1 Crore Challenge',tag:'Pre-launch · Owner-reported counter',price:9,desc:'A planned five-minute collection-counter experience. ₹0 paid ads. One idea. One big challenge. Paid access is not open yet.',url:'one-crore-challenge.html',available:false,cta:'Explore the challenge'},
  {id:'ai-side-hustle',cat:'ai-skills',name:'AI Side Hustle Masterclass',tag:'New · Launch price',price:199,regularPrice:599,desc:'English self-study kit: 8 modules, 100 AI prompts, client outreach templates and a 30-day action plan.',url:'ai-side-hustle.html',buy:'https://rzp.io/rzp/TeHD8RX',img:'ai-side-hustle-cover.jpg',width:900,height:900},
  {id:'career-pack',cat:'careers',name:'RDW Career Pack',tag:'Most popular',price:299,desc:'3 ATS resume templates, 3 cover letters, LinkedIn guide, 200 interview answers and 10 AI prompts.',url:'career-pack.html',buy:'https://rzp.io/rzp/rdw-career-pack',img:'career-pack-cover-v2.png'},
  {id:'get-shortlisted',cat:'ebooks',name:'Get Shortlisted',tag:'Launch price',price:99,desc:'The 30-day interview-call plan for Indian freshers.',url:'ebook-get-shortlisted.html',buy:'https://rzp.io/rzp/rdw-get-shortlisted',img:'ebook-get-shortlisted-v2.png'},
