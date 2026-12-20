@@ -1,27 +1,9 @@
 <!doctype html><html lang="en-IN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Digital Store: Career Kits, E-books &amp; Telugu Tools | RDW</title><meta name="description" content="Browse Raw Digital Works career kits, practical e-books, Telugu home-business tools and free downloads. Pay by UPI, card or net banking."><meta name="robots" content="index,follow"><link rel="canonical" href="https://rawdigitalworks-del.github.io/store.html">
-<meta name="theme-color" content="#07090b"><link rel="stylesheet" href="site.css"><link rel="icon" href="logo-rdw-96.jpg"><link rel="apple-touch-icon" href="logo-rdw-96.jpg"><meta property="og:title" content="Digital Store: Career Kits, E-books &amp; Telugu Tools | RDW"><meta property="og:description" content="Browse Raw Digital Works career kits, practical e-books, Telugu home-business tools and free downloads. Pay by UPI, card or net banking."><meta name="twitter:title" content="Digital Store: Career Kits, E-books &amp; Telugu Tools | RDW"><meta name="twitter:description" content="Browse Raw Digital Works career kits, practical e-books, Telugu home-business tools and free downloads. Pay by UPI, card or net banking."></head>
-<body><header class="top" id="top"></header><main>
-<section class="hero hero-sm"><div class="wrap"><span class="eyebrow">Store</span><h1>Everything in one place — <em>pick a category.</em></h1>
-<p class="lead">Career kits, short e-books, Telugu packs for home businesses and free downloads. Pay with UPI, cards or net banking through Razorpay.</p>
-<div class="chips" id="chips" role="tablist" aria-label="Product categories"></div></div></section>
-<section class="alt"><div class="wrap" id="store"></div></section>
-<section><div class="wrap"><h2>How buying works</h2><div class="grid g3 steps">
-<div class="card"><span class="num">1</span><h3>Pick &amp; pay</h3><p>Click Buy now and pay on Razorpay's secure page.</p></div>
-<div class="card"><span class="num">2</span><h3>Get your files</h3><p>The download is sent to the email or WhatsApp number you gave at checkout. Check Spam if it is late.</p></div>
-<div class="card"><span class="num">3</span><h3>Need help?</h3><p>Message us on <a href="https://wa.me/917995115661" target="_blank" rel="noopener">WhatsApp 7995115661</a> or email <a href="mailto:rawdigitalworks@gmail.com">rawdigitalworks@gmail.com</a> with your payment ID. See the <a href="refunds.html">refund policy</a>.</p></div></div></div></section>
-</main><footer id="foot"></footer><script src="site-ecd6540.js"></script><script src="catalog.js?v=e870bd1"></script>
-<script>
-(function(){
- const box=document.getElementById('store'),chips=document.getElementById('chips');
- const want=(location.hash||'').slice(1);let cur=CATS.some(c=>c.id===want)?want:'all';
- function draw(){
-  chips.innerHTML=[{id:'all',name:'All'}].concat(CATS).map(c=>`<button class="chip ${c.id===cur?'on':''}" data-id="${c.id}">${_e(c.name)}</button>`).join('');
-  const groups=cur==='all'?CATS:CATS.filter(c=>c.id===cur);
-  box.innerHTML=groups.map(c=>{const items=PRODUCTS.filter(p=>p.cat===c.id);return `<div class="cat" id="${c.id}"><div class="cat-head"><h2>${c.icon} ${_e(c.name)}</h2><p class="sub">${_e(c.blurb)}</p></div><div class="grid g3">${items.map(pcard).join('')}</div></div>`}).join('');
- }
- chips.addEventListener('click',e=>{const b=e.target.closest('.chip');if(!b)return;cur=b.dataset.id;try{history.replaceState(null,'',cur==='all'?'store.html':'#'+cur)}catch(_){}draw();});
- draw();
-})();
-</script></body></html>
-
+<title>Digital Kits &amp; E-books with Clear Prices | Raw Digital Works</title><meta name="description" content="Browse all Raw Digital Works digital kits in one place. Career, AI, Telugu business, budgeting, Android safety and creator tools from ₹99. Pay securely with Razorpay."><meta name="robots" content="index,follow"><link rel="canonical" href="https://rawdigitalworks-del.github.io/store.html">
+<meta name="theme-color" content="#07090b"><link rel="stylesheet" href="site.css"><link rel="icon" href="logo-rdw-96.jpg"><link rel="apple-touch-icon" href="logo-rdw-96.jpg"><meta property="og:title" content="Digital Kits &amp; E-books with Clear Prices | Raw Digital Works"><meta property="og:description" content="All practical career, AI and Telugu digital kits together in one simple store."><meta name="twitter:title" content="Digital Kits &amp; E-books with Clear Prices | Raw Digital Works"><meta name="twitter:description" content="All practical career, AI and Telugu digital kits together in one simple store."></head>
+<body data-nolead><header class="top" id="top"></header><main>
+<section class="hero hero-sm"><div class="wrap"><span class="eyebrow">Digital store</span><h1>Choose a kit. <em>Pay once.</em></h1><p class="lead">All products and prices are below. Pay securely through Razorpay. We send your digital files by email or WhatsApp within 24 hours.</p></div></section>
+<section class="alt"><div class="wrap"><h2>All products</h2><p class="sub">Pick the kit that fits what you need. No subscription.</p><div class="grid g3" id="store"></div><p style="margin-top:24px;color:var(--muted)">Looking for free job-search resources? <a href="free-resume-template.html">Get the free resume kit</a> or <a href="guides.html">browse the free guides</a>.</p></div></section>
+<section><div class="wrap"><h2>Need help?</h2><p class="lead">Message <a href="https://wa.me/917995115661">WhatsApp 7995115661</a> or <a href="mailto:rawdigitalworks@gmail.com">email us</a> with your payment ID. Read the <a href="refunds.html">refund policy</a>.</p></div></section>
+</main><footer id="foot"></footer><script src="site-simple-20261220.js"></script><script src="catalog.js?v=simple-20261220"></script>
+<script>document.getElementById('store').innerHTML=PRODUCTS.filter(p=>p.buy&&p.price>0).map(pcard).join('');</script></body></html>
